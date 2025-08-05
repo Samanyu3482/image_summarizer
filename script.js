@@ -60,7 +60,7 @@
 
             try {
                 // Define the API endpoint and key
-                const apiKey = "AIzaSyDIJ1Xr8dh5iveR8nCwoqZsKOimAmikTSw";
+                const apiKey = "";
                 const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
 
                 // Create the prompt and image payload
